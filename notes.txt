@@ -4,4 +4,5 @@ add worker.txt
 add branch feature
 creature commit in branch feature
 test git merge in branch master
-test conflict 
+test conflict
+
